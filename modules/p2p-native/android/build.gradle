@@ -1,0 +1,16 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.localp2p.videocall.p2pnative'
+version = '1.0.0'
+
+android {
+  namespace "expo.modules.p2pnative"
+
+  defaultConfig {
+    versionCode 1
+    versionName "1.0.0"
+  }
+}

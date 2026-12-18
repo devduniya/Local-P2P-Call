@@ -1,0 +1,8 @@
+{
+  "name": "p2p-native",
+  "version": "1.0.0",
+  "description": "Local Expo module: Android NSD discovery, TCP signaling, network monitor, audio routing and call foreground service.",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}

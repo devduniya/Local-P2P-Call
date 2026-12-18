@@ -1,0 +1,52 @@
+{
+  "name": "local-p2p-video-call",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android-only, serverless peer-to-peer video calling over the local network (Host / Client modes). React Native + Expo SDK 54, WebRTC, Kotlin native module.",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "prebuild": "expo prebuild --platform android",
+    "android": "expo run:android",
+    "apk": "node scripts/build-apk.js",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "ios": "expo run:ios"
+  },
+  "dependencies": {
+    "@config-plugins/react-native-webrtc": "^15.0.2",
+    "expo": "^58.1.4",
+    "expo-constants": "~58.0.16",
+    "expo-keep-awake": "~58.0.4",
+    "expo-linking": "~58.0.17",
+    "expo-modules-core": "~58.2.3",
+    "expo-router": "^58.1.1",
+    "expo-status-bar": "~58.0.6",
+    "expo-system-ui": "~58.0.7",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-webrtc": "~124.0.7"
+  },
+  "devDependencies": {
+    "@types/jest": "~29.5.14",
+    "@types/react": "~19.1.0",
+    "babel-preset-expo": "^58.0.31",
+    "jest": "^25.0.0",
+    "jest-expo": "^37.0.0",
+    "react-dom": "^19.1.0",
+    "typescript": "~5.9.2"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "moduleNameMapper": {
+      "^@/(.*)$": "<rootDir>/src/$1"
+    },
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "/android/",
+      "/ios/"
+    ]
+  }
+}
